@@ -100,7 +100,7 @@
           ["Kezelések megtekintése", "L:#behandlungen"],
           ["Árak megtekintése", "L:preisliste"],
           ["Gyakori kérdések", "L:#faq"],
-          ["Tudástár", "L:/wissen"],
+          ["Tudástár", "L:wissen"],
           ["Időpontfoglalás", "L:termin"],
           ["Kapcsolatfelvétel", "L:kontakt"]]},
         q0: { t: "Mi foglalkoztatja leginkább?", a: [
