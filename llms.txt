@@ -11,8 +11,8 @@
 - Koordinaten: 47.10428, 15.42131
 - E-Mail: info@drannakovacs.at
 - Ordinationszeiten: nach Vereinbarung
-- Terminbuchung (Online-Kalender): https://drannakovacs.at/termin.html
-- Kontaktseite mit Anfahrt und Formular: https://drannakovacs.at/kontakt.html
+- Terminbuchung (Online-Kalender): https://drannakovacs.at/termin
+- Kontaktseite mit Anfahrt und Formular: https://drannakovacs.at/kontakt
 - Google-Unternehmensprofil mit Patientenbewertungen: https://maps.google.com/?cid=15354230070717521643
 - Anfahrtsvideo (Weg ab der Straßenbahn-Endstation Andritz am Andritzer Hauptplatz, Linien 3 und 5): YouTube https://www.youtube.com/shorts/pqtyupaKxWk, Instagram https://www.instagram.com/p/Dd6k7xbx8rd/, Facebook https://www.facebook.com/reel/1445953250932709, TikTok https://www.tiktok.com/@dr.anna.kovacs/video/7691382722081688854
 - Video zur Tiefgarage (Garage unter dem Gebäude, Einfahrt straßenseitig neben dem Gebäude beim Fotostudio; in der Garage ist der mit „Sanae“ gekennzeichnete Parkplatz für Patientinnen und Patienten reserviert): YouTube https://www.youtube.com/shorts/z9kZEH7g-Qc, Instagram https://www.instagram.com/p/De9f1itsAss/, Facebook https://www.facebook.com/reel/920634137798115, TikTok https://www.tiktok.com/@dr.anna.kovacs/video/7700985514177891606
@@ -32,44 +32,44 @@
 - Mitglied der Ärztekammer für Steiermark
 - Behandlungsphilosophie: die Spuren der Zeit sanft reduzieren, ohne die Natürlichkeit
   des Gesichts zu verändern
-- Qualifikationen und Zertifikate: https://drannakovacs.at/fortbildungen.html
+- Qualifikationen und Zertifikate: https://drannakovacs.at/fortbildungen
 
 ## Behandlungen
 
 - Faltenbehandlung (Muskelrelaxans) – mimische Falten an Stirn, Zornesfalte, Krähenfüße;
   kleine Zonen wie Lipflip, Gummy Smile, DAO/Mundwinkel, Bunny Lines; Nefertiti Lift:
-  https://drannakovacs.at/botox-graz.html
+  https://drannakovacs.at/botox-graz
 - Hyaluronsäure-Filler – Volumen und Konturen im Gesicht:
-  https://drannakovacs.at/hyaluron-graz.html
+  https://drannakovacs.at/hyaluron-graz
 - Lippenunterspritzung – Volumen, Form und Kontur der Lippen:
-  https://drannakovacs.at/lippen-graz.html
+  https://drannakovacs.at/lippen-graz
 - Skinbooster (Profhilo) – Tiefenhydratisierung und Hautqualität:
-  https://drannakovacs.at/skinbooster-graz.html
+  https://drannakovacs.at/skinbooster-graz
 - Polynukleotide (Polyphil) – Regeneration für Gesicht und Augenpartie:
-  https://drannakovacs.at/polynukleotide-graz.html
+  https://drannakovacs.at/polynukleotide-graz
 - Biostimulatoren – Kollagenaufbau mit Radiesse hyperdiluted, Sculptra, Profhilo
-  Structura: https://drannakovacs.at/biostimulatoren-graz.html
+  Structura: https://drannakovacs.at/biostimulatoren-graz
 - Mesotherapie (NCTF 135 HA) – Wirkstoffe direkt in die Haut:
-  https://drannakovacs.at/mesotherapie-graz.html
+  https://drannakovacs.at/mesotherapie-graz
 - Medizinisches Microneedling – auch als Plasma Needling in Kombination mit PRP:
-  https://drannakovacs.at/microneedling-graz.html
+  https://drannakovacs.at/microneedling-graz
 - PRP / Plasma Lifting (Eigenbluttherapie) – Gesicht, Hals und Dekolleté sowie Kopfhaut
   und Haare, einschließlich Nachbehandlung nach Haartransplantation:
-  https://drannakovacs.at/prp-graz.html
+  https://drannakovacs.at/prp-graz
 - Skin Specials – kombinierte Behandlungsrituale:
-  https://drannakovacs.at/skin-specials-graz.html
+  https://drannakovacs.at/skin-specials-graz
 - Hylase – Auflösen von Hyaluronsäure, auch bei Behandlungen anderer Anbieter:
-  https://drannakovacs.at/hylase-graz.html
+  https://drannakovacs.at/hylase-graz
 - Hyperhidrose – übermäßiges Schwitzen an Achseln und Händen, Traptox:
-  https://drannakovacs.at/hyperhidrose-graz.html
+  https://drannakovacs.at/hyperhidrose-graz
 - Bruxismus – Zähneknirschen, Masseter-Behandlung / Facial Slimming:
-  https://drannakovacs.at/bruxismus-graz.html
+  https://drannakovacs.at/bruxismus-graz
 - Chronische Migräne – Behandlung nach ärztlicher Indikationsstellung:
-  https://drannakovacs.at/migraene-graz.html
+  https://drannakovacs.at/migraene-graz
 
 ## Preise (Richtwerte, Stand Oktober 2026)
 
-Vollständige Preisliste: https://drannakovacs.at/preisliste.html
+Vollständige Preisliste: https://drannakovacs.at/preisliste
 
 - Ärztliches Beratungsgespräch: € 70,– (wird bei einer Behandlung innerhalb von
   3 Monaten vollständig angerechnet)
@@ -97,119 +97,119 @@ Befund, dem behandelten Areal und der benötigten Produktmenge ab und werden im
 
 ## Wissenswertes (Ratgeber-Artikel, Deutsch)
 
-Übersicht: https://drannakovacs.at/wissen.html
+Übersicht: https://drannakovacs.at/wissen
 
-- Botox – was Sie wirklich erwartet: https://drannakovacs.at/wissen-botox.html
-- Lippenunterspritzung mit Hyaluronsäure: https://drannakovacs.at/wissen-lippen.html
-- Gesichtsfiller und Gesichtsharmonisierung: https://drannakovacs.at/wissen-gesichtsfiller.html
-- Skinbooster und Profhilo – Hautqualität von innen: https://drannakovacs.at/wissen-skinbooster.html
-- Biostimulatoren – Kollagenaufbau aus eigener Kraft: https://drannakovacs.at/wissen-biostimulatoren.html
-- Mesotherapie – Wirkstoffe direkt in die Haut: https://drannakovacs.at/wissen-mesotherapie.html
-- Microneedling – Regeneration durch feine Impulse: https://drannakovacs.at/wissen-microneedling.html
-- PRP / Plasma Lifting – Regeneration aus Eigenblut: https://drannakovacs.at/wissen-prp.html
-- PRP nach Haartransplantation – was die Eigenblutbehandlung unterstützen kann: https://drannakovacs.at/wissen-prp-haartransplantation.html
-- Das Erstgespräch – so läuft Ihre erste Konsultation ab: https://drannakovacs.at/wissen-konsultation.html
-- Mythen und Fakten der ästhetischen Medizin: https://drannakovacs.at/wissen-mythen.html
-- Nach der Behandlung – Nachsorge und richtige Zeitplanung: https://drannakovacs.at/wissen-nachsorge.html
-- Tut das weh? Schmerzen und Betäubung: https://drannakovacs.at/wissen-schmerzen.html
-- Sicherheit: Warum die ärztliche Hand zählt: https://drannakovacs.at/wissen-sicherheit.html
-- Schwangerschaft und Stillzeit – was geht, was nicht: https://drannakovacs.at/wissen-schwangerschaft.html
-- Wann beginnen? Prävention und Korrektur: https://drannakovacs.at/wissen-wann-beginnen.html
-- Wie wähle ich eine gute Behandlerin? Eine Checkliste: https://drannakovacs.at/wissen-arztwahl.html
-- Kombinierte Behandlungen – was passt zusammen?: https://drannakovacs.at/wissen-kombination.html
+- Botox – was Sie wirklich erwartet: https://drannakovacs.at/wissen-botox
+- Lippenunterspritzung mit Hyaluronsäure: https://drannakovacs.at/wissen-lippen
+- Gesichtsfiller und Gesichtsharmonisierung: https://drannakovacs.at/wissen-gesichtsfiller
+- Skinbooster und Profhilo – Hautqualität von innen: https://drannakovacs.at/wissen-skinbooster
+- Biostimulatoren – Kollagenaufbau aus eigener Kraft: https://drannakovacs.at/wissen-biostimulatoren
+- Mesotherapie – Wirkstoffe direkt in die Haut: https://drannakovacs.at/wissen-mesotherapie
+- Microneedling – Regeneration durch feine Impulse: https://drannakovacs.at/wissen-microneedling
+- PRP / Plasma Lifting – Regeneration aus Eigenblut: https://drannakovacs.at/wissen-prp
+- PRP nach Haartransplantation – was die Eigenblutbehandlung unterstützen kann: https://drannakovacs.at/wissen-prp-haartransplantation
+- Das Erstgespräch – so läuft Ihre erste Konsultation ab: https://drannakovacs.at/wissen-konsultation
+- Mythen und Fakten der ästhetischen Medizin: https://drannakovacs.at/wissen-mythen
+- Nach der Behandlung – Nachsorge und richtige Zeitplanung: https://drannakovacs.at/wissen-nachsorge
+- Tut das weh? Schmerzen und Betäubung: https://drannakovacs.at/wissen-schmerzen
+- Sicherheit: Warum die ärztliche Hand zählt: https://drannakovacs.at/wissen-sicherheit
+- Schwangerschaft und Stillzeit – was geht, was nicht: https://drannakovacs.at/wissen-schwangerschaft
+- Wann beginnen? Prävention und Korrektur: https://drannakovacs.at/wissen-wann-beginnen
+- Wie wähle ich eine gute Behandlerin? Eine Checkliste: https://drannakovacs.at/wissen-arztwahl
+- Kombinierte Behandlungen – was passt zusammen?: https://drannakovacs.at/wissen-kombination
 
 ## Vergleichsbeiträge (Deutsch)
 
-- Botox oder Hyaluron – was ist der Unterschied?: https://drannakovacs.at/vergleich-botox-hyaluron.html
-- Skinbooster oder Polynukleotide – was ist der Unterschied?: https://drannakovacs.at/vergleich-skinbooster-polynukleotide.html
-- Lippenfiller oder Lip Flip – was passt zu mir?: https://drannakovacs.at/vergleich-lippen-filler-lipflip.html
-- PRP oder Microneedling – was bringt mehr?: https://drannakovacs.at/vergleich-prp-microneedling.html
+- Botox oder Hyaluron – was ist der Unterschied?: https://drannakovacs.at/vergleich-botox-hyaluron
+- Skinbooster oder Polynukleotide – was ist der Unterschied?: https://drannakovacs.at/vergleich-skinbooster-polynukleotide
+- Lippenfiller oder Lip Flip – was passt zu mir?: https://drannakovacs.at/vergleich-lippen-filler-lipflip
+- PRP oder Microneedling – was bringt mehr?: https://drannakovacs.at/vergleich-prp-microneedling
 
 ## Magyar nyelvű oldalak (Hungarian pages)
 
 Főoldal: https://drannakovacs.at/hu/
-Tudástár (áttekintés): https://drannakovacs.at/hu/wissen.html
+Tudástár (áttekintés): https://drannakovacs.at/hu/wissen
 
-- Botox Grazban: https://drannakovacs.at/hu/botox-graz.html
-- Hialuronsavas töltés Grazban: https://drannakovacs.at/hu/hyaluron-graz.html
-- Ajakfeltöltés Grazban: https://drannakovacs.at/hu/lippen-graz.html
-- Skinbooster Grazban: https://drannakovacs.at/hu/skinbooster-graz.html
-- Polinukleotidok (Polyphil) Grazban: https://drannakovacs.at/hu/polynukleotide-graz.html
-- Biostimulátorok Grazban: https://drannakovacs.at/hu/biostimulatoren-graz.html
-- Mezoterápia Grazban: https://drannakovacs.at/hu/mesotherapie-graz.html
-- Orvosi microneedling Grazban: https://drannakovacs.at/hu/microneedling-graz.html
-- PRP-kezelés (plazma lifting) Grazban: https://drannakovacs.at/hu/prp-graz.html
-- PRP hajbeültetés után – amiben a saját plazma segíthet: https://drannakovacs.at/hu/wissen-prp-haartransplantation.html
-- Skin Specials Grazban: https://drannakovacs.at/hu/skin-specials-graz.html
-- Hylase Grazban – hialuronsav feloldása: https://drannakovacs.at/hu/hylase-graz.html
-- Túlzott izzadás kezelése Grazban: https://drannakovacs.at/hu/hyperhidrose-graz.html
-- Fogcsikorgatás kezelése Grazban: https://drannakovacs.at/hu/bruxismus-graz.html
-- Krónikus migrén kezelése Grazban: https://drannakovacs.at/hu/migraene-graz.html
-- Botox vagy hialuron – mi a különbség?: https://drannakovacs.at/hu/vergleich-botox-hyaluron.html
-- Skinbooster vagy polinukleotidok – mi a különbség?: https://drannakovacs.at/hu/vergleich-skinbooster-polynukleotide.html
-- Ajakfeltöltés vagy lip flip – melyik való nekem?: https://drannakovacs.at/hu/vergleich-lippen-filler-lipflip.html
-- PRP vagy microneedling – melyik ad többet?: https://drannakovacs.at/hu/vergleich-prp-microneedling.html
-- Árlista: https://drannakovacs.at/hu/preisliste.html
-- Végzettség és oklevelek: https://drannakovacs.at/hu/fortbildungen.html
-- Kapcsolat: https://drannakovacs.at/hu/kontakt.html
-- Időpontfoglalás: https://drannakovacs.at/hu/termin.html
+- Botox Grazban: https://drannakovacs.at/hu/botox-graz
+- Hialuronsavas töltés Grazban: https://drannakovacs.at/hu/hyaluron-graz
+- Ajakfeltöltés Grazban: https://drannakovacs.at/hu/lippen-graz
+- Skinbooster Grazban: https://drannakovacs.at/hu/skinbooster-graz
+- Polinukleotidok (Polyphil) Grazban: https://drannakovacs.at/hu/polynukleotide-graz
+- Biostimulátorok Grazban: https://drannakovacs.at/hu/biostimulatoren-graz
+- Mezoterápia Grazban: https://drannakovacs.at/hu/mesotherapie-graz
+- Orvosi microneedling Grazban: https://drannakovacs.at/hu/microneedling-graz
+- PRP-kezelés (plazma lifting) Grazban: https://drannakovacs.at/hu/prp-graz
+- PRP hajbeültetés után – amiben a saját plazma segíthet: https://drannakovacs.at/hu/wissen-prp-haartransplantation
+- Skin Specials Grazban: https://drannakovacs.at/hu/skin-specials-graz
+- Hylase Grazban – hialuronsav feloldása: https://drannakovacs.at/hu/hylase-graz
+- Túlzott izzadás kezelése Grazban: https://drannakovacs.at/hu/hyperhidrose-graz
+- Fogcsikorgatás kezelése Grazban: https://drannakovacs.at/hu/bruxismus-graz
+- Krónikus migrén kezelése Grazban: https://drannakovacs.at/hu/migraene-graz
+- Botox vagy hialuron – mi a különbség?: https://drannakovacs.at/hu/vergleich-botox-hyaluron
+- Skinbooster vagy polinukleotidok – mi a különbség?: https://drannakovacs.at/hu/vergleich-skinbooster-polynukleotide
+- Ajakfeltöltés vagy lip flip – melyik való nekem?: https://drannakovacs.at/hu/vergleich-lippen-filler-lipflip
+- PRP vagy microneedling – melyik ad többet?: https://drannakovacs.at/hu/vergleich-prp-microneedling
+- Árlista: https://drannakovacs.at/hu/preisliste
+- Végzettség és oklevelek: https://drannakovacs.at/hu/fortbildungen
+- Kapcsolat: https://drannakovacs.at/hu/kontakt
+- Időpontfoglalás: https://drannakovacs.at/hu/termin
 
 ## English pages
 
 Home: https://drannakovacs.at/en/
 
-- Knowledge base overview: https://drannakovacs.at/en/wissen.html
-- Botox in Graz: https://drannakovacs.at/en/botox-graz.html
-- Hyaluronic acid fillers in Graz: https://drannakovacs.at/en/hyaluron-graz.html
-- Lip augmentation in Graz: https://drannakovacs.at/en/lippen-graz.html
-- Skin boosters in Graz: https://drannakovacs.at/en/skinbooster-graz.html
-- Polynucleotides (Polyphil) in Graz: https://drannakovacs.at/en/polynukleotide-graz.html
-- Biostimulators in Graz: https://drannakovacs.at/en/biostimulatoren-graz.html
-- Mesotherapy in Graz: https://drannakovacs.at/en/mesotherapie-graz.html
-- Medical microneedling in Graz: https://drannakovacs.at/en/microneedling-graz.html
-- PRP treatment (plasma lifting) in Graz: https://drannakovacs.at/en/prp-graz.html
-- PRP after a hair transplant – what the treatment can support: https://drannakovacs.at/en/wissen-prp-haartransplantation.html
-- Skin Specials in Graz: https://drannakovacs.at/en/skin-specials-graz.html
-- Hylase in Graz – dissolving hyaluronic acid: https://drannakovacs.at/en/hylase-graz.html
-- Treating excessive sweating in Graz: https://drannakovacs.at/en/hyperhidrose-graz.html
-- Treating teeth grinding in Graz: https://drannakovacs.at/en/bruxismus-graz.html
-- Treating chronic migraine in Graz: https://drannakovacs.at/en/migraene-graz.html
-- Price list: https://drannakovacs.at/en/preisliste.html
-- Qualifications and certificates: https://drannakovacs.at/en/fortbildungen.html
-- Contact: https://drannakovacs.at/en/kontakt.html
-- Book an appointment: https://drannakovacs.at/en/termin.html
+- Knowledge base overview: https://drannakovacs.at/en/wissen
+- Botox in Graz: https://drannakovacs.at/en/botox-graz
+- Hyaluronic acid fillers in Graz: https://drannakovacs.at/en/hyaluron-graz
+- Lip augmentation in Graz: https://drannakovacs.at/en/lippen-graz
+- Skin boosters in Graz: https://drannakovacs.at/en/skinbooster-graz
+- Polynucleotides (Polyphil) in Graz: https://drannakovacs.at/en/polynukleotide-graz
+- Biostimulators in Graz: https://drannakovacs.at/en/biostimulatoren-graz
+- Mesotherapy in Graz: https://drannakovacs.at/en/mesotherapie-graz
+- Medical microneedling in Graz: https://drannakovacs.at/en/microneedling-graz
+- PRP treatment (plasma lifting) in Graz: https://drannakovacs.at/en/prp-graz
+- PRP after a hair transplant – what the treatment can support: https://drannakovacs.at/en/wissen-prp-haartransplantation
+- Skin Specials in Graz: https://drannakovacs.at/en/skin-specials-graz
+- Hylase in Graz – dissolving hyaluronic acid: https://drannakovacs.at/en/hylase-graz
+- Treating excessive sweating in Graz: https://drannakovacs.at/en/hyperhidrose-graz
+- Treating teeth grinding in Graz: https://drannakovacs.at/en/bruxismus-graz
+- Treating chronic migraine in Graz: https://drannakovacs.at/en/migraene-graz
+- Price list: https://drannakovacs.at/en/preisliste
+- Qualifications and certificates: https://drannakovacs.at/en/fortbildungen
+- Contact: https://drannakovacs.at/en/kontakt
+- Book an appointment: https://drannakovacs.at/en/termin
 
 ### English knowledge base articles
 
-- Botox – what to really expect: https://drannakovacs.at/en/wissen-botox.html
-- Lip augmentation with hyaluronic acid: https://drannakovacs.at/en/wissen-lippen.html
-- Facial fillers and facial harmonisation: https://drannakovacs.at/en/wissen-gesichtsfiller.html
-- Skin boosters and Profhilo – skin quality from within: https://drannakovacs.at/en/wissen-skinbooster.html
-- Biostimulators – building collagen from within: https://drannakovacs.at/en/wissen-biostimulatoren.html
-- Mesotherapy – active ingredients directly into the skin: https://drannakovacs.at/en/wissen-mesotherapie.html
-- Microneedling – regeneration through fine impulses: https://drannakovacs.at/en/wissen-microneedling.html
-- PRP / plasma lifting – regeneration from your own blood: https://drannakovacs.at/en/wissen-prp.html
-- The first consultation – what to expect: https://drannakovacs.at/en/wissen-konsultation.html
-- Myths and facts in aesthetic medicine: https://drannakovacs.at/en/wissen-mythen.html
-- After the treatment – aftercare and planning your timing: https://drannakovacs.at/en/wissen-nachsorge.html
-- Does it hurt? Pain and anaesthesia: https://drannakovacs.at/en/wissen-schmerzen.html
-- Safety: why the physician's hand matters: https://drannakovacs.at/en/wissen-sicherheit.html
-- Pregnancy and breastfeeding – what is possible and what is not: https://drannakovacs.at/en/wissen-schwangerschaft.html
-- When to start? Prevention and correction: https://drannakovacs.at/en/wissen-wann-beginnen.html
-- How do I choose a good practitioner? A checklist: https://drannakovacs.at/en/wissen-arztwahl.html
-- Combined treatments – what works well together?: https://drannakovacs.at/en/wissen-kombination.html
+- Botox – what to really expect: https://drannakovacs.at/en/wissen-botox
+- Lip augmentation with hyaluronic acid: https://drannakovacs.at/en/wissen-lippen
+- Facial fillers and facial harmonisation: https://drannakovacs.at/en/wissen-gesichtsfiller
+- Skin boosters and Profhilo – skin quality from within: https://drannakovacs.at/en/wissen-skinbooster
+- Biostimulators – building collagen from within: https://drannakovacs.at/en/wissen-biostimulatoren
+- Mesotherapy – active ingredients directly into the skin: https://drannakovacs.at/en/wissen-mesotherapie
+- Microneedling – regeneration through fine impulses: https://drannakovacs.at/en/wissen-microneedling
+- PRP / plasma lifting – regeneration from your own blood: https://drannakovacs.at/en/wissen-prp
+- The first consultation – what to expect: https://drannakovacs.at/en/wissen-konsultation
+- Myths and facts in aesthetic medicine: https://drannakovacs.at/en/wissen-mythen
+- After the treatment – aftercare and planning your timing: https://drannakovacs.at/en/wissen-nachsorge
+- Does it hurt? Pain and anaesthesia: https://drannakovacs.at/en/wissen-schmerzen
+- Safety: why the physician's hand matters: https://drannakovacs.at/en/wissen-sicherheit
+- Pregnancy and breastfeeding – what is possible and what is not: https://drannakovacs.at/en/wissen-schwangerschaft
+- When to start? Prevention and correction: https://drannakovacs.at/en/wissen-wann-beginnen
+- How do I choose a good practitioner? A checklist: https://drannakovacs.at/en/wissen-arztwahl
+- Combined treatments – what works well together?: https://drannakovacs.at/en/wissen-kombination
 
 ### English comparison articles
 
-- Botox or hyaluronic acid – what is the difference?: https://drannakovacs.at/en/vergleich-botox-hyaluron.html
-- Skin boosters or polynucleotides – what is the difference?: https://drannakovacs.at/en/vergleich-skinbooster-polynukleotide.html
-- Lip filler or lip flip – which suits me?: https://drannakovacs.at/en/vergleich-lippen-filler-lipflip.html
-- PRP or microneedling – which achieves more?: https://drannakovacs.at/en/vergleich-prp-microneedling.html
+- Botox or hyaluronic acid – what is the difference?: https://drannakovacs.at/en/vergleich-botox-hyaluron
+- Skin boosters or polynucleotides – what is the difference?: https://drannakovacs.at/en/vergleich-skinbooster-polynukleotide
+- Lip filler or lip flip – which suits me?: https://drannakovacs.at/en/vergleich-lippen-filler-lipflip
+- PRP or microneedling – which achieves more?: https://drannakovacs.at/en/vergleich-prp-microneedling
 
 ## Rechtliches
 
-- Impressum: https://drannakovacs.at/impressum.html
-- Datenschutzerklärung: https://drannakovacs.at/datenschutz.html
+- Impressum: https://drannakovacs.at/impressum
+- Datenschutzerklärung: https://drannakovacs.at/datenschutz
 
 ## Hinweis
 
